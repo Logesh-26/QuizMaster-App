@@ -1,7 +1,7 @@
 import mongoose from "mongoose";
-
+const MONGODB_URL = process.env.MONGODB_URL;
 export const connectDB = async () => {
-    await mongoose.connect("mongodb+srv://vkhari040_db_user:1JnWTVRdvcrbJ44L@cluster0.mgoz5z4.mongodb.net/QuizApp")
+    await mongoose.connect(MONGODB_URL)
         .then(() => {
             console.log("DB connected")
         })
