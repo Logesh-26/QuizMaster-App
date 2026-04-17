@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from 'react'
 import { useApi } from '../services/api/api.js';
-import { dashboardStyles } from '../assets/dummyStyles.jsx';
+import { dashboardStyles } from '../assets/dummyStyles';
 import { AlertCircle, BarChart, CheckCircle, ChevronRight, Clock, Eye, EyeOff, Upload, Users, XCircle } from 'lucide-react';
 
 //Helper Functions
